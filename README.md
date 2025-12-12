@@ -1,7 +1,7 @@
 # Frequency shift keying test
 
-- [English](https://yurai-git.github.io/ews-test/en)
-- [Japanese](https://yurai-git.github.io/ews-test/ja)
+- [English](https://ews-test.pages.dev/en)
+- [Japanese](https://ews-test.pages.dev/ja)
 
 ## Local development
 
